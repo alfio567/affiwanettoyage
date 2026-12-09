@@ -450,6 +450,12 @@
             <small class="field__error" aria-live="polite"></small>
           </div>
 
+          <!-- Champ piège anti-robots : invisible pour les visiteurs -->
+          <div class="sr-only" aria-hidden="true">
+            <label for="website">Ne pas remplir</label>
+            <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+          </div>
+
           <button type="submit" class="btn btn--primary btn--block btn--lg">Envoyer ma demande</button>
 
           <p class="form__success" role="status" hidden>

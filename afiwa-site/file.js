@@ -288,13 +288,20 @@
   });
 
   /**
-   * Fonction d'envoi.
-   * Pour l'instant elle simule un délai. Remplacez le contenu par exemple par :
-   *   return fetch("https://votre-endpoint.com/contact", { method: "POST", body: data });
+   * Envoi de la demande vers Google Sheets (voir GUIDE-DEMANDES.md).
+   * Collez ci-dessous l'URL du script Google (elle se termine par /exec).
    */
-  function sendForm(data) {
-    return new Promise((resolve) => {
-      setTimeout(() => resolve(data), 900);
+  const FORM_ENDPOINT = "";
+
+  async function sendForm(data) {
+    if (!FORM_ENDPOINT) throw new Error("FORM_ENDPOINT n'est pas configuré");
+
+    const res = await fetch(FORM_ENDPOINT, {
+      method: "POST",
+      body: new URLSearchParams(data),
     });
+    const result = await res.json();
+    if (!result.ok) throw new Error(result.error || "Envoi refusé");
+    return result;
   }
 })();
