@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AFIWA Nettoyage | Nettoyage professionnel, industriel et spécialisé en Île-de-France</title>
+  <meta name="description" content="AFIWA Nettoyage : nettoyage professionnel, industriel et spécialisé en Île-de-France. Devis gratuit et intervention rapide 7j/7 et 24h/24.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Sprite d'icônes (réutilisables avec <use>) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-phone" viewBox="0 0 24 24">
+      <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/>
+    </symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24">
+      <g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="2" y="4" width="20" height="16" rx="2"/>
+        <polyline points="22,6 12,13 2,6"/>
+      </g>
+    </symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24">
+      <g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <line x1="5" y1="12" x2="19" y2="12"/>
+        <polyline points="12 5 19 12 12 19"/>
+      </g>
+    </symbol>
+    <symbol id="i-check" viewBox="0 0 24 24">
+      <polyline points="20 6 9 17 4 12" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="i-star" viewBox="0 0 24 24">
+      <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" fill="currentColor"/>
+    </symbol>
+    <symbol id="i-search" viewBox="0 0 24 24">
+      <g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+        <circle cx="11" cy="11" r="7"/>
+        <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+      </g>
+    </symbol>
+  </svg>
+
+  <!-- ============ HEADER ============ -->
+  <header class="header" id="top">
+    <div class="container header__inner">
+      <a href="#top" class="logo" aria-label="AFIWA Groupe, retour à l'accueil">
+        <img src="images/logo-afiwa.png" alt="AFIWA Groupe" width="517" height="389">
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Navigation principale">
+        <a href="#service-pro">Nettoyage professionnel</a>
+        <a href="#service-industriel">Nettoyage industriel</a>
+        <a href="#service-specialise">Nettoyage spécialisé</a>
+        <a href="#devis">Contact</a>
+      </nav>
+
+      <div class="header__actions">
+        <a href="tel:+33605587258" class="btn btn--primary btn--sm header__phone" aria-label="Appeler le 06 05 58 72 58">
+          <svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>
+          <span>06 05 58 72 58</span>
+        </a>
+        <a href="#devis" class="btn btn--outline btn--sm header__quote">Devis gratuit</a>
+        <button class="burger" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <span class="badge">
+            <svg class="icon icon--star" aria-hidden="true"><use href="#i-star"/></svg>
+            Service Pro &amp; Industriel en Île-de-France
+          </span>
+
+          <h1 class="hero__title">
+            Votre partenaire nettoyage <span class="nowrap">en Île-de-France</span>
+          </h1>
+
+          <ul class="chips">
+            <li class="chip"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Équipes qualifiées</li>
+            <li class="chip"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Intervention rapide 7j/7 et 24h/24</li>
+          </ul>
+
+          <p class="hero__text">
+            Nettoyage professionnel, nettoyage industriel et nettoyage spécialisé : bureaux, usines, chantiers,
+            cuisines professionnelles, remise en état après sinistre. Des interventions soignées pour des locaux
+            propres, sains et sécurisés.
+          </p>
+
+          <div class="hero__cta">
+            <a href="#services" class="btn btn--primary btn--lg">
+              Découvrir nos services
+              <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a href="#devis" class="btn btn--outline btn--lg">Demander un devis</a>
+          </div>
+
+          <ul class="hero__stats">
+            <li><svg class="icon icon--star" aria-hidden="true"><use href="#i-star"/></svg> 4.9/5 Avis Clients</li>
+            <li>+500 Clients Satisfaits</li>
+            <li>Devis en 24h</li>
+          </ul>
+        </div>
+
+        <div class="hero__media">
+          <img src="images/hero-bureaux.jpg" alt="Équipe AFIWA réalisant le nettoyage d'un hall de bureaux" width="1200" height="1000" fetchpriority="high">
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SERVICES ============ -->
+    <section class="services" id="services">
+      <div class="container">
+        <header class="section-head">
+          <h2>Nos services de nettoyage</h2>
+          <p>Choisissez votre domaine d’intervention pour afficher le détail de nos prestations.</p>
+        </header>
+
+        <!-- Les cartes servent de sélecteur : une seule liste est affichée à la fois -->
+        <div class="services__grid">
+
+          <article class="card service is-active" id="service-pro" data-domain="pro">
+            <div class="card__img">
+              <img src="images/nettoyage-professionnel.jpg" alt="Agents AFIWA entretenant des bureaux" loading="lazy" width="800" height="500">
+            </div>
+            <div class="card__body">
+              <h3>Nettoyage professionnel</h3>
+              <p>Entretien régulier de vos bureaux, commerces, immeubles et copropriétés.</p>
+              <div class="card__foot">
+                <span class="card__count" data-count></span>
+                <button class="btn btn--outline btn--blue btn--block service__btn" type="button" aria-controls="panel-pro" aria-pressed="true">
+                  Voir les prestations
+                  <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card service" id="service-industriel" data-domain="industriel">
+            <div class="card__img">
+              <img src="images/nettoyage-industriel.jpg" alt="Équipes AFIWA nettoyant un entrepôt industriel avec autolaveuse" loading="lazy" width="800" height="500">
+            </div>
+            <div class="card__body">
+              <h3>Nettoyage industriel</h3>
+              <p>AFIWA intervient dans les environnements industriels, logistiques et sur les chantiers.</p>
+              <div class="card__foot">
+                <span class="card__count" data-count></span>
+                <button class="btn btn--outline btn--blue btn--block service__btn" type="button" aria-controls="panel-industriel" aria-pressed="false">
+                  Voir les prestations
+                  <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card service" id="service-specialise" data-domain="specialise">
+            <div class="card__img">
+              <img src="images/nettoyage-specialise.jpg" alt="Technicien AFIWA nettoyant une hotte de cuisine professionnelle" loading="lazy" width="800" height="500">
+            </div>
+            <div class="card__body">
+              <h3>Nettoyage spécialisé</h3>
+              <p>AFIWA propose des interventions spécifiques nécessitant des techniques, des équipements et des protocoles de nettoyage adaptés.</p>
+              <div class="card__foot">
+                <span class="card__count" data-count></span>
+                <button class="btn btn--outline btn--blue btn--block service__btn" type="button" aria-controls="panel-specialise" aria-pressed="false">
+                  Voir les prestations
+                  <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+        <!-- ============ CATALOGUE ============ -->
+        <div class="catalog" id="catalogue">
+
+          <!-- Professionnel -->
+          <section class="catalog__panel" id="panel-pro" data-domain="pro" aria-labelledby="title-pro">
+            <div class="catalog__head">
+              <div>
+                <h3 id="title-pro">Nettoyage professionnel</h3>
+                <p class="catalog__count" aria-live="polite"></p>
+              </div>
+              <label class="catalog__search">
+                <svg class="icon" aria-hidden="true"><use href="#i-search"/></svg>
+                <span class="sr-only">Rechercher une prestation</span>
+                <input type="search" placeholder="Rechercher une prestation…" autocomplete="off">
+              </label>
+            </div>
+
+            <div class="catalog__body catalog__body--two" id="body-pro">
+              <div class="group">
+                <ul class="catalog__list">
+                  <li>Nettoyage et entretien de bureaux, commerces, immeubles et copropriétés</li>
+                  <li>Gestion et sorties de conteneurs à poubelles</li>
+                  <li>Nettoyage des parkings, vitrines et surfaces vitrées</li>
+                  <li>Shampouinage des moquettes et tapis</li>
+                  <li>Décapage et traitement des sols</li>
+                  <li>Lavage mécanisé des sols</li>
+                  <li>Remplacement temporaire d’agents de propreté</li>
+                </ul>
+              </div>
+            </div>
+
+            <button class="btn btn--outline btn--blue catalog__more" type="button" aria-expanded="false" aria-controls="body-pro" hidden></button>
+            <p class="catalog__empty" hidden>Aucune prestation ne correspond à votre recherche.</p>
+
+            <div class="catalog__foot">
+              <p>Et bien d’autres prestations sur demande.</p>
+              <a href="#devis" class="btn btn--primary btn--sm">Demander un devis</a>
+            </div>
+          </section>
+
+          <!-- Industriel -->
+          <section class="catalog__panel" id="panel-industriel" data-domain="industriel" aria-labelledby="title-industriel" hidden>
+            <div class="catalog__head">
+              <div>
+                <h3 id="title-industriel">Nettoyage industriel</h3>
+                <p class="catalog__count" aria-live="polite"></p>
+              </div>
+              <label class="catalog__search">
+                <svg class="icon" aria-hidden="true"><use href="#i-search"/></svg>
+                <span class="sr-only">Rechercher une prestation</span>
+                <input type="search" placeholder="Rechercher une prestation…" autocomplete="off">
+              </label>
+            </div>
+
+            <div class="catalog__body" id="body-industriel">
+              <div class="group">
+                <ul class="catalog__list">
+                  <li>Nettoyage des usines</li>
+                  <li>Nettoyage des entrepôts</li>
+                  <li>Nettoyage des plateformes logistiques</li>
+                  <li>Nettoyage des hangars</li>
+                  <li>Nettoyage des ateliers</li>
+                  <li>Nettoyage des garages automobiles</li>
+                  <li>Nettoyage des locaux techniques</li>
+                  <li>Nettoyage des chaînes de production</li>
+                  <li>Nettoyage extérieur des machines industrielles</li>
+                  <li>Dégraissage des équipements industriels</li>
+                  <li>Nettoyage des sols industriels</li>
+                  <li>Nettoyage haute pression</li>
+                  <li>Nettoyage des sites de production</li>
+                  <li>Nettoyage de fin de chantier</li>
+                  <li>Nettoyage en cours de chantier</li>
+                  <li>Nettoyage avant livraison de chantier</li>
+                  <li>Nettoyage après travaux de rénovation</li>
+                  <li>Nettoyage des bases de vie de chantier</li>
+                  <li>Ramassage et évacuation des gravats non dangereux</li>
+                  <li>Enlèvement des déchets de chantier</li>
+                  <li>Débarras des locaux professionnels</li>
+                  <li>Débarras des caves et greniers</li>
+                  <li>Débarras des entrepôts</li>
+                  <li>Débarras des encombrants</li>
+                  <li>Remise en état des locaux abandonnés</li>
+                  <li>Remise en état après déménagement</li>
+                  <li>Remise en état avant location</li>
+                  <li>Nettoyage des fientes de pigeons</li>
+                  <li>Nettoyage des combles souillés par les pigeons</li>
+                  <li>Nettoyage des terrasses et cours</li>
+                  <li>Nettoyage des façades</li>
+                  <li>Nettoyage des bardages industriels</li>
+                  <li>Nettoyage des quais de chargement</li>
+                  <li>Nettoyage des parkings souterrains</li>
+                  <li>Nettoyage des zones de stockage</li>
+                  <li>Nettoyage des conteneurs et bennes</li>
+                </ul>
+              </div>
+            </div>
+
+            <button class="btn btn--outline btn--blue catalog__more" type="button" aria-expanded="false" aria-controls="body-industriel" hidden></button>
+            <p class="catalog__empty" hidden>Aucune prestation ne correspond à votre recherche.</p>
+
+            <div class="catalog__foot">
+              <p>Et bien d’autres prestations sur demande.</p>
+              <a href="#devis" class="btn btn--primary btn--sm">Demander un devis</a>
+            </div>
+          </section>
+
+          <!-- Spécialisé -->
+          <section class="catalog__panel" id="panel-specialise" data-domain="specialise" aria-labelledby="title-specialise" hidden>
+            <div class="catalog__head">
+              <div>
+                <h3 id="title-specialise">Nettoyage spécialisé</h3>
+                <p class="catalog__count" aria-live="polite"></p>
+              </div>
+              <label class="catalog__search">
+                <svg class="icon" aria-hidden="true"><use href="#i-search"/></svg>
+                <span class="sr-only">Rechercher une prestation</span>
+                <input type="search" placeholder="Rechercher une prestation…" autocomplete="off">
+              </label>
+            </div>
+
+            <div class="catalog__body" id="body-specialise">
+
+              <div class="group">
+                <h4 class="group__title">Hygiène et bionettoyage</h4>
+                <ul class="catalog__list">
+                  <li>Bionettoyage des locaux</li>
+                  <li>Nettoyage écologique</li>
+                  <li>Nettoyage à la vapeur</li>
+                  <li>Nettoyage avec des produits écolabellisés</li>
+                  <li>Nettoyage des établissements de santé</li>
+                  <li>Nettoyage des maisons de retraite et EHPAD</li>
+                  <li>Nettoyage des laboratoires</li>
+                  <li>Nettoyage des zones sensibles</li>
+                  <li>Désinfection des surfaces</li>
+                  <li>Traitement des mauvaises odeurs</li>
+                </ul>
+              </div>
+
+              <div class="group">
+                <h4 class="group__title">Nettoyage des cuisines professionnelles</h4>
+                <ul class="catalog__list">
+                  <li>Nettoyage des hottes aspirantes</li>
+                  <li>Dégraissage des filtres de hottes</li>
+                  <li>Nettoyage des conduits d’extraction</li>
+                  <li>Nettoyage des caissons et moteurs d’extraction</li>
+                  <li>Dégraissage des cuisines professionnelles</li>
+                  <li>Nettoyage des équipements de cuisson</li>
+                  <li>Nettoyage des fours professionnels</li>
+                  <li>Nettoyage des chambres froides</li>
+                  <li>Nettoyage des réserves alimentaires</li>
+                  <li>Nettoyage des laboratoires alimentaires</li>
+                </ul>
+              </div>
+
+              <div class="group">
+                <h4 class="group__title">Nettoyage après sinistre et situations difficiles</h4>
+                <ul class="catalog__list">
+                  <li>Nettoyage après incendie</li>
+                  <li>Nettoyage après dégât des eaux</li>
+                  <li>Nettoyage après inondation</li>
+                  <li>Nettoyage après vandalisme</li>
+                  <li>Nettoyage de logements insalubres</li>
+                  <li>Nettoyage syndrome de Diogène</li>
+                  <li>Nettoyage après décès</li>
+                  <li>Nettoyage de logements très encombrés</li>
+                  <li>Élimination des traces de suie</li>
+                  <li>Nettoyage et traitement des moisissures superficielles</li>
+                  <li>Enlèvement de graffitis et tags</li>
+                  <li>Nettoyage après infestation de nuisibles</li>
+                  <li>Assainissement des locaux souillés</li>
+                </ul>
+              </div>
+
+              <div class="group">
+                <h4 class="group__title">Nettoyage extérieur et entretien du patrimoine</h4>
+                <ul class="catalog__list">
+                  <li>Nettoyage des monuments funéraires</li>
+                  <li>Entretien des tombes et sépultures</li>
+                  <li>Nettoyage des cimetières</li>
+                  <li>Nettoyage des monuments publics</li>
+                  <li>Nettoyage du mobilier urbain</li>
+                  <li>Nettoyage des panneaux de signalisation</li>
+                  <li>Nettoyage des abribus</li>
+                  <li>Nettoyage des panneaux publicitaires</li>
+                  <li>Nettoyage des panneaux solaires</li>
+                  <li>Nettoyage des gouttières</li>
+                  <li>Nettoyage et démoussage des toitures</li>
+                  <li>Nettoyage des murs et clôtures</li>
+                  <li>Nettoyage des pavés et allées</li>
+                  <li>Nettoyage des terrasses en bois</li>
+                  <li>Nettoyage des aires de jeux</li>
+                  <li>Nettoyage des surfaces en hauteur</li>
+                </ul>
+              </div>
+
+            </div>
+
+            <button class="btn btn--outline btn--blue catalog__more" type="button" aria-expanded="false" aria-controls="body-specialise" hidden></button>
+            <p class="catalog__empty" hidden>Aucune prestation ne correspond à votre recherche.</p>
+
+            <div class="catalog__foot">
+              <p>Et bien d’autres prestations sur demande.</p>
+              <a href="#devis" class="btn btn--primary btn--sm">Demander un devis</a>
+            </div>
+          </section>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ DEVIS ============ -->
+    <section class="quote" id="devis">
+      <div class="container quote__grid">
+
+        <div class="quote__info">
+          <span class="eyebrow">Devis rapide &amp; gratuit</span>
+          <h2>Demandez votre devis gratuit</h2>
+          <p class="lead">Décrivez-nous votre besoin : nous vous recontactons rapidement.</p>
+
+          <a href="tel:+33605587258" class="quote__phone">
+            <svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>
+            06 05 58 72 58
+          </a>
+          <a href="mailto:contact@afiwagroupe.com" class="quote__mail">
+            <svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>
+            contact@afiwagroupe.com
+          </a>
+
+          <p class="quote__zone">Interventions en Île-de-France (75, 77, 78, 91, 92, 93, 94, 95)</p>
+        </div>
+
+        <form class="form card" id="devis-form" novalidate>
+          <div class="form__row">
+            <div class="field">
+              <label for="nom">Nom</label>
+              <input id="nom" name="nom" type="text" placeholder="Nom" autocomplete="name" required>
+              <small class="field__error" aria-live="polite"></small>
+            </div>
+            <div class="field">
+              <label for="tel">Téléphone</label>
+              <input id="tel" name="telephone" type="tel" placeholder="06 00 00 00 00" autocomplete="tel" required>
+              <small class="field__error" aria-live="polite"></small>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" placeholder="vous@exemple.fr" autocomplete="email" required>
+            <small class="field__error" aria-live="polite"></small>
+          </div>
+
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Décrivez votre besoin (10 caractères minimum)" required></textarea>
+            <small class="field__error" aria-live="polite"></small>
+          </div>
+
+          <div class="field field--checkbox">
+            <label class="checkbox">
+              <input type="checkbox" id="consent" name="consent" required>
+              <span>
+                J’accepte que mes données (nom, téléphone, message) soient utilisées par AFIWA Nettoyage pour me
+                recontacter au sujet de ma demande. Voir notre <a href="#">politique de confidentialité</a>.
+              </span>
+            </label>
+            <small class="field__error" aria-live="polite"></small>
+          </div>
+
+          <button type="submit" class="btn btn--primary btn--block btn--lg">Envoyer ma demande</button>
+
+          <p class="form__success" role="status" hidden>
+            Merci ! Votre demande a bien été envoyée. Nous vous recontactons rapidement.
+          </p>
+        </form>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer__grid">
+
+      <div class="footer__brand">
+        <div class="footer__brand-top">
+          <span class="footer__logo" aria-hidden="true">
+            <img src="images/logo-afiwa.png" alt="" width="517" height="389">
+          </span>
+          <span class="footer__domain">afiwanettoyage.com</span>
+        </div>
+        <p class="footer__legal">SIRET : 909 780 249 00027 • RCS Bobigny : 909 780 249</p>
+      </div>
+
+      <div class="footer__col">
+        <h4>Nos Services</h4>
+        <ul>
+          <li><a href="#service-pro">Nettoyage professionnel</a></li>
+          <li><a href="#service-industriel">Nettoyage industriel</a></li>
+          <li><a href="#service-specialise">Nettoyage spécialisé</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h4>Entreprise</h4>
+        <ul>
+          <li><a href="#top">À propos</a></li>
+          <li><a href="#devis">Contact</a></li>
+          <li><a href="#devis">Devis gratuit</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h4>Légal</h4>
+        <ul>
+          <li><a href="#">Mentions légales</a></li>
+          <li><a href="#">Politique de confidentialité</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="container footer__bottom">
+      <p>© <span id="year">2026</span> AFIWANETTOYAGE.COM. Tous droits réservés.</p>
+    </div>
+  </footer>
+
+  <script src="file.js"></script>
+</body>
+</html>
