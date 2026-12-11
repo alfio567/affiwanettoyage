@@ -463,10 +463,6 @@ textarea {
 
 .section-head p {
   margin-top: 0.9rem;
-}
-
-.section-head p:first-child {
-  margin-top: 0;
   font-size: 1.1rem;
   color: var(--muted);
 }
@@ -671,10 +667,6 @@ textarea {
 
 .lead {
   margin-top: 1rem;
-}
-
-.lead.lead--first {
-  margin-top: 0;
   font-size: 1.15rem;
   color: var(--muted);
 }
