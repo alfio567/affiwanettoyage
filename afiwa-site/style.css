@@ -983,8 +983,9 @@ textarea {
     grid-template-columns: 1fr;
   }
 
+  /* Sur tablette et téléphone, la grande photo du haut est masquée */
   .hero__media {
-    aspect-ratio: 16 / 11;
+    display: none;
   }
 
   .services__grid {
@@ -1053,7 +1054,7 @@ textarea {
   }
 
   .hero {
-    padding-top: 2.25rem;
+    padding: 2.25rem 0 1.75rem;
   }
 
   .hero__title {
@@ -1079,6 +1080,10 @@ textarea {
   .services,
   .quote {
     padding: 3.5rem 0;
+  }
+
+  .services {
+    padding-top: 1.25rem;
   }
 
   .section-head {
