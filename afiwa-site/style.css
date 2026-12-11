@@ -330,7 +330,7 @@ textarea {
 /* ---------- Hero ---------- */
 .hero {
   position: relative;
-  padding: clamp(3rem, 6vw, 5.5rem) 0 clamp(1.5rem, 3vw, 2.5rem);
+  padding: clamp(3rem, 6vw, 5.5rem) 0 clamp(3.5rem, 6vw, 5rem);
   background:
     radial-gradient(900px 500px at 0% 0%, rgba(43, 182, 115, 0.08), transparent 60%),
     linear-gradient(180deg, #ffffff 0%, var(--bg-soft) 100%);
@@ -339,26 +339,9 @@ textarea {
 
 .hero__grid {
   display: grid;
-  grid-template-columns: 1fr;
-}
-
-/* Sans photo : contenu centré sur ordinateur */
-@media (min-width: 961px) {
-  .hero__content {
-    max-width: 52rem;
-    margin: 0 auto;
-    text-align: center;
-  }
-
-  .hero__content .chips,
-  .hero__content .hero__cta {
-    justify-content: center;
-  }
-
-  .hero__content .hero__text {
-    margin-left: auto;
-    margin-right: auto;
-  }
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: clamp(2rem, 5vw, 4rem);
 }
 
 .badge {
@@ -445,6 +428,26 @@ textarea {
   color: #9aaca6;
 }
 
+.hero__media {
+  position: relative;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  background: linear-gradient(135deg, #dfeae5, #cfe2d8);
+  aspect-ratio: 5 / 4.4;
+}
+
+.hero__media picture {
+  display: block;
+  height: 100%;
+}
+
+.hero__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
 /* ---------- Titres de section ---------- */
 .section-head {
   max-width: 46rem;
@@ -470,7 +473,7 @@ textarea {
 
 /* ---------- Services : cartes avec liste déroulante ---------- */
 .services {
-  padding: clamp(1.25rem, 3vw, 2.5rem) 0 clamp(4rem, 8vw, 6rem);
+  padding: clamp(4rem, 8vw, 6rem) 0;
   background: linear-gradient(180deg, var(--bg-soft) 0%, #eef4f1 100%);
 }
 
@@ -977,6 +980,22 @@ textarea {
 
   .nav a::after {
     display: none;
+  }
+
+  .hero {
+    padding-bottom: 1.75rem;
+  }
+
+  .hero__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero__media {
+    display: none;
+  }
+
+  .services {
+    padding-top: 1.25rem;
   }
 
   .services__grid {
