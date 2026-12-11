@@ -1177,3 +1177,10 @@ textarea {
     display: none;
   }
 }
+
+@media (max-width: 640px) {
+  /* Les liens légaux suivent la liste « Entreprise » avec le même espacement */
+  .footer__col--legal {
+    margin-top: calc(0.7rem - 2rem);
+  }
+}
