@@ -2,7 +2,7 @@
    AFIWA Nettoyage : interactions
    - ombre du header au scroll
    - menu burger mobile
-   - sélection d'un domaine + catalogue (recherche, liste réduite sur mobile)
+   - liste des prestations dépliable dans chaque carte
    - validation du formulaire de devis
    ========================================================== */
 
@@ -12,9 +12,6 @@
   /* ---------- Utilitaires ---------- */
   const $ = (sel, ctx = document) => ctx.querySelector(sel);
   const $$ = (sel, ctx = document) => Array.from(ctx.querySelectorAll(sel));
-  const plural = (n, word) => `${n} ${word}${n > 1 ? "s" : ""}`;
-  const normalize = (str) =>
-    str.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().trim();
   const onMq = (mq, fn) =>
     mq.addEventListener ? mq.addEventListener("change", fn) : mq.addListener(fn);
 
@@ -64,110 +61,25 @@
     });
   }
 
-  /* ---------- Services : sélection d'un domaine + catalogue ---------- */
-  const cards = $$(".service[data-domain]");
-  const panels = $$(".catalog__panel");
-  const catalog = $("#catalogue");
-  const mqMobile = window.matchMedia("(max-width: 760px)");
-  const COLLAPSE_LIMIT = 6; // nombre de prestations visibles par groupe sur téléphone
-  const states = new Map();
+  /* ---------- Services : liste des prestations dans chaque carte ---------- */
+  $$(".service").forEach((card) => {
+    const btn = $(".service__btn", card);
+    const list = btn && document.getElementById(btn.getAttribute("aria-controls"));
+    if (!btn || !list) return;
+    const label = $("span", btn);
 
-  panels.forEach((panel) => {
-    const items = $$("li", panel);
-    const card = cards.find((c) => c.dataset.domain === panel.dataset.domain);
-
-    const st = {
-      input: $('input[type="search"]', panel),
-      items,
-      groups: $$(".group", panel),
-      count: $(".catalog__count", panel),
-      empty: $(".catalog__empty", panel),
-      more: $(".catalog__more", panel),
-      total: items.length,
-      expanded: false,
-    };
-    states.set(panel, st);
-
-    // Nombre de prestations affiché sur la carte
-    const countEl = card && $("[data-count]", card);
-    if (countEl) countEl.textContent = plural(st.total, "prestation");
-
-    st.input.addEventListener("input", () => render(panel));
-    st.more.addEventListener("click", () => {
-      st.expanded = !st.expanded;
-      render(panel);
+    btn.addEventListener("click", () => {
+      const open = list.hidden;
+      list.hidden = !open;
+      card.classList.toggle("is-open", open);
+      btn.setAttribute("aria-expanded", String(open));
+      if (label) label.textContent = open ? "Masquer les prestations" : "Voir les prestations";
+      // En refermant une longue liste, on revient sur la carte
+      if (!open && card.getBoundingClientRect().top < 0) {
+        card.scrollIntoView({ behavior: "smooth", block: "start" });
+      }
     });
   });
-
-  /**
-   * Met à jour un catalogue : filtre de recherche, compteur,
-   * message "aucun résultat" et réduction de la liste sur téléphone.
-   */
-  function render(panel) {
-    const st = states.get(panel);
-    if (!st) return;
-
-    const q = normalize(st.input.value);
-
-    let visible = 0;
-    st.items.forEach((li) => {
-      const match = !q || normalize(li.textContent).includes(q);
-      li.hidden = !match;
-      if (match) visible++;
-    });
-
-    st.groups.forEach((group) => {
-      group.hidden = !$$("li", group).some((li) => !li.hidden);
-    });
-
-    st.count.textContent = q
-      ? `${plural(visible, "résultat")} sur ${st.total}`
-      : plural(st.total, "prestation");
-    st.empty.hidden = visible > 0;
-
-    // Sur téléphone, la liste est réduite (sauf pendant une recherche)
-    const collapsible = mqMobile.matches && !q && st.total > COLLAPSE_LIMIT;
-    panel.dataset.collapsed = String(collapsible && !st.expanded);
-    st.more.hidden = !collapsible;
-    st.more.textContent = st.expanded
-      ? "Réduire la liste"
-      : `Voir toutes les prestations (${st.total})`;
-    st.more.setAttribute("aria-expanded", String(st.expanded));
-  }
-
-  /**
-   * Affiche le catalogue du domaine choisi (une seule liste à la fois).
-   */
-  function setActive(domain, { scroll = false } = {}) {
-    cards.forEach((card) => {
-      const on = card.dataset.domain === domain;
-      card.classList.toggle("is-active", on);
-      const btn = $(".service__btn", card);
-      if (btn) btn.setAttribute("aria-pressed", String(on));
-    });
-
-    panels.forEach((panel) => {
-      panel.hidden = panel.dataset.domain !== domain;
-    });
-
-    if (scroll && catalog) {
-      catalog.scrollIntoView({ behavior: "smooth", block: "start" });
-    }
-  }
-
-  cards.forEach((card) => {
-    card.addEventListener("click", () => {
-      setActive(card.dataset.domain, { scroll: true });
-    });
-  });
-
-  // Recalcul de la liste réduite si on passe téléphone <-> ordinateur
-  onMq(mqMobile, () => panels.forEach((panel) => render(panel)));
-
-  // État initial
-  const initial = cards.find((c) => c.classList.contains("is-active")) || cards[0];
-  if (initial) setActive(initial.dataset.domain);
-  panels.forEach((panel) => render(panel));
 
   /* ---------- Formulaire de devis ---------- */
   const form = $("#devis-form");
