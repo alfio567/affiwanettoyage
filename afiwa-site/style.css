@@ -1160,3 +1160,20 @@ textarea {
     animation-duration: 0.01ms !important;
   }
 }
+
+/* ---------- Téléphone uniquement : pied de page ---------- */
+@media (max-width: 760px) {
+  /* SIRET et RCS chacun sur sa ligne */
+  .footer__legal span {
+    display: block;
+  }
+
+  .footer__legal .footer__sep {
+    display: none;
+  }
+
+  /* Pas de titre « Légal » au-dessus des liens */
+  .footer__col--legal h4 {
+    display: none;
+  }
+}
